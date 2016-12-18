@@ -63,12 +63,17 @@ gmail-backup-*.tar.gz file instead of the Windows binary "gmail-backup.exe".
 
 ## Error reporting:
 
-If you want to report some errors in this software, please use our user support 
-mailing list:
+Questions that may already have your answer can be found in [issues](https://github.com/chandanbansal/gmail-backup/issues).
+If it doesn't solve your problem post a [new issue](https://github.com/chandanbansal/gmail-backup/issues/new).
 
-Please post in issues
+To speed up the solution of your problem, please run the program with --debug command line option and include full traceback of the error. Include also the version of GMail Backup you have used. Please report the issue in following format.
 
-To speed up the solution of your problem, please run the program with --debug
-command line option and include full traceback of the error. Include also the
-version of GMail Backup you have used.
+**What steps will reproduce the problem?**
+
+**What is the expected output? What do you see instead?**
+
+**What version of the product are you using? On what operating system?**
+
+**Please provide any additional information below.**
+
 Thanks.
